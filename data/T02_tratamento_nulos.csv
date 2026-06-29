@@ -1,0 +1,5 @@
+﻿Dataset,Nulos Encontrados,Tratamento Aplicado,Justificativa Tecnica
+orders,4.908 nulos,"14 imputados, 4.894 mantidos","14 pedidos delivered sem data de aprovação imputados pela mediana (0,3h). Demais são nulos semânticos (pedidos cancelados/não entregues)."
+reviews,145.903 nulos,Placeholder textual,"review_comment_title e review_comment_message são opcionais. 88% e 59% sem preenchimento. Substituídos por ""Sem título"" / ""Sem comentário""."
+products,2.448 nulos,Imputação por mediana,"610 produtos com cadastro incompleto recebem categoria ""sem_categoria"" e mediana nas colunas numéricas. 2 sem dimensões físicas: mediana global."
+Demais datasets,0,Nenhuma ação,"payments, items, customers, sellers e translation estavam 100% íntegros."

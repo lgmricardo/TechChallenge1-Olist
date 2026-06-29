@@ -1,0 +1,6 @@
+﻿Faixa de Atraso,Nota Media,Pedidos,Impacto vs No Prazo
+No prazo ou antes,"4,29",89.944,Referencia (melhor cenario)
+Ate 3 dias de atraso,"3,29",1.856,-23% na nota
+4 a 7 dias de atraso,"2,1",1.756,-51% na nota
+8 a 14 dias de atraso,"1,68",1.452,-61% na nota
+15 ou mais dias de atraso,"1,72",1.345,-60% na nota

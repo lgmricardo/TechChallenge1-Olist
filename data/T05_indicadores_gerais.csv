@@ -1,0 +1,13 @@
+﻿Indicador,Valor,Observacao
+GMV Bruto (todos os pagamentos),"R$ 16.008.872,12",Soma total dos pagamentos registrados
+(-) Pagamentos de pedidos cancelados,"R$ 143.255,60",625 pedidos cancelados
+GMV Liquido Ajustado,"R$ 15.865.616,52",Valor efetivamente realizado — KPI principal
+Total de Pedidos Unicos,99.441,Identificados por order_id
+Clientes Unicos,96.096,Identificados por customer_unique_id
+Vendedores Ativos,3.095,Sellers cadastrados na plataforma
+Ticket Medio por Pedido,"R$ 160,99",Media aritmetica — afetada por outliers
+Ticket Mediana por Pedido,"R$ 105,29",Mais representativo do cliente tipico
+Crescimento YoY Q1/2017 -> Q1/2018,"303,0%",Ajustado para sazonalidade (mesmo periodo)
+Lead Time Medio (compra -> entrega),12.1 dias,Tempo medio entre compra e entrega
+Taxa de Pedidos com Atraso,"6,8%",Em relacao ao prazo estimado
+Taxa de Recompra,"3,1%",Clientes com 2 ou mais pedidos

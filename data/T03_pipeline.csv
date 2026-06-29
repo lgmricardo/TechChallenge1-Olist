@@ -1,0 +1,6 @@
+﻿Etapa,Nome,O que faz
+Etapa 1,Ingestao,Leitura dos 8 CSVs em DataFrames pandas. Sem qualquer transformação — apenas carregamento. Validação de integridade (contagem de linhas e colunas).
+Etapa 2,Qualidade,Aplicação do tratamento de nulos documentado na Tabela 2. Conversão de datas com precisão microsegundo para evitar overflow. Imputação controlada com medianas.
+Etapa 3,Enriquecimento,"Criação de colunas derivadas: freight_ratio, atraso_dias, lead_time_dias, ano_mes, quarter. Tradução de categorias. Construção da tabela mestre."
+Etapa 4,Analises,"13 blocos analíticos sequenciais (GMV, evolução trimestral, meios de pagamento, satisfação, atraso, categorias, concentração geográfica, recompra, lead time, etc)."
+Etapa 5,Exportacao,"Cada resultado analítico exportado como CSV individual em ./outputs/. Nomenclatura padronizada (A_gmv, B_evolucao_mensal, etc) para rastreabilidade."

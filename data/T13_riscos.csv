@@ -1,0 +1,6 @@
+﻿Risco / Limitacao,Impacto,Declaracao / Mitigacao
+Dataset limitado a 2016-2018,Alto,Tendencias servem como referencia historica; nao devem ser extrapoladas para o mercado atual
+Analise de sentimento sem NLP robusto,Medio,"Classificacao por palavras-chave: 25% nao classificados. NLP (BERT, spaCy) como evolucao futura"
+Vies geografico — 42% em SP,Medio,Analises regionais lidas com assimetria SP vs Norte-Nordeste em vista
+Dados de 2016 insuficientes,Baixo,Apenas 329 pedidos em 2016. Serie temporal inicia em Q1/2017 para ter base estatistica valida
+Causalidade vs correlacao,Medio,Atraso correlaciona com nota baixa (causa direta) mas nao com churn estrutural (correlacao fraca de 1 p.p.)

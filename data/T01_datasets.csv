@@ -1,0 +1,9 @@
+﻿Dataset,Linhas,Conteudo e Papel na Analise
+olist_orders_dataset,99.441,"Tabela central. Contém order_id, customer_id, order_status e timestamps. É o ponto de convergência de todas as análises — todo indicador passa por aqui."
+olist_order_payments_dataset,103.886,"Comportamento financeiro por pedido. Um pedido pode ter múltiplos pagamentos. Contém payment_type, payment_installments e payment_value."
+olist_order_items_dataset,112.650,Itens individuais por pedido (um pedido pode ter N itens). Chave para análises por produto e por vendedor. Traz price e freight_value separadamente.
+olist_customers_dataset,99.441,"Dados cadastrais. customer_unique_id identifica o cliente físico (diferente de customer_id, gerado a cada pedido). Crítico para análise de recompra."
+olist_order_reviews_dataset,99.224,Avaliações pós-compra com review_score (1 a 5). Fonte da análise de satisfação.
+olist_products_dataset,32.951,"Catálogo de produtos com atributos físicos (peso, dimensões) e categoria."
+olist_sellers_dataset,3.095,Dados dos vendedores. Inclui localização — permite análise de assimetria logística.
+product_category_name_translation,71,Tradução das 71 categorias de produto para inglês. Lookup para padronizar nomes.
