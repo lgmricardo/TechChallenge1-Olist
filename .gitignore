@@ -1,0 +1,49 @@
+# Datasets brutos — disponíveis no Kaggle (olist-brazilian-ecommerce)
+data/
+
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Arquivos temporários de análise exploratória anteriores
+Avaliar_dados.py
+Motivo_avaliacao_1.py
+Total_pgmt_x_cartao.py
+detrator_1_2_grafico.py
+detrator_1_4_grafico.py
+pgmt_3x_x_4-12x.py
+pgmt_carta_vista_x_parcelado.py
+pgmt_vista_x_parcelado.py
+picos_atraso.py
+picos_atraso_reviews_v2.py
+review_Distribuicao_Notas.py
+valor_alto_frete.py
+valor_total_pedidos.py
+vl_receber_mais90dias.py
+"qtd_Pedidos _x_AtrasoEnv.py"
+"Tempo de pedidos com atraso.py"
+
+# Outputs intermediários de análise exploratória anterior (raiz)
+/charts/
+/diagramas/
+/tabelas/
+grafico*.png
+distribuicao_atrasos.csv
+picos_atraso*.csv
+mapa_brasil_olist.html
+
+# Office / lock files
+*.tmp
+~$*
